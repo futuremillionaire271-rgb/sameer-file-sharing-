@@ -5,6 +5,12 @@ const path = "src/routes/__root.tsx";
 let s = fs.readFileSync(path, "utf8");
 const before = s;
 
+// Idempotent: the repo may already carry a previous run of this patch.
+if (s.includes("beam.css?url")) {
+  console.log("root shell already patched, skipping");
+  process.exit(0);
+}
+
 s = s.replace('import { button } from "@higgsfield/quanta/button";\n', "");
 s = s.replace('import { NotFound } from "@higgsfield/quanta/not-found";\n', "");
 
