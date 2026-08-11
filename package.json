@@ -1,0 +1,31 @@
+{
+  "name": "qrdrop",
+  "version": "1.0.0",
+  "description": "Send files between devices on the same Wi-Fi by scanning a QR code. No dependencies, no cloud.",
+  "bin": {
+    "qrdrop": "bin/qrdrop.js"
+  },
+  "main": "src/server.js",
+  "scripts": {
+    "test": "node test/run.js",
+    "start": "node bin/qrdrop.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "keywords": [
+    "qr",
+    "qrcode",
+    "file-sharing",
+    "lan",
+    "wifi",
+    "airdrop",
+    "transfer"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  }
+}
